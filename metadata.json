@@ -1,0 +1,6 @@
+{
+  "name": "Copilot AI",
+  "description": "Real-time dark-glass AI interview and meeting copilot with live audio transcription, resume-tailored streaming answers, and instant screen coding problem solving.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
